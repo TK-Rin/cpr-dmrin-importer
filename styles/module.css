@@ -1,0 +1,18 @@
+.cpr-dmrin-importer input[name="code"] {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+}
+
+.cpr-dmrin-importer .cpr-import-status.invalid-code {
+  color: var(--color-level-error, #c33);
+}
+
+.cpr-dmrin-importer ul {
+  max-height: 12em;
+  overflow-y: auto;
+}
+
+.cpr-dmrin-importer .hint {
+  font-size: var(--font-size-12, 12px);
+  opacity: 0.8;
+}

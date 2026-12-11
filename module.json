@@ -1,0 +1,44 @@
+{
+  "id": "cpr-dmrin-importer",
+  "title": "Cyberpunk RED Importer (DM Rin Night City Edition)",
+  "description": "Import characters and NPCs from cyberpunkred.com into DM Rin Night City Edition with an export code. Port of the Cyberpunk RED Importer by Aaron Olkin (MIT).",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "DM Rin",
+      "url": "https://github.com/TK-Rin"
+    },
+    {
+      "name": "Aaron Olkin (original Cyberpunk RED Importer)",
+      "url": "https://github.com/aolkin/cyberpunkred-importer"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core-dmrin",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/module.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "license": "LICENSE",
+  "readme": "README.md"
+}

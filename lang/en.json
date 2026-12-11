@@ -1,0 +1,30 @@
+{
+  "CPRIMPORT": {
+    "Title": "Import from cyberpunkred.com",
+    "HeaderButton": "Import",
+    "DirectoryButton": "Import cyberpunkred.com",
+    "Target": "Import into: <b>{target}</b>",
+    "NewActor": "a new actor",
+    "CodeLabel": "Character export code",
+    "Hint": "Use Export on cyberpunkred.com to get a 6-character code. Existing skills, stats and lifepath on the actor are overwritten.",
+    "InvalidCode": "Codes are 6 letters or digits.",
+    "Loading": "Loading data...",
+    "Found": "{kind} to import: {name}",
+    "TypeCharacter": "Character",
+    "TypeNpc": "NPC",
+    "LoadFailed": "Could not load this code: {error}",
+    "ImportButton": "Import",
+    "Cancel": "Cancel",
+    "Close": "Close",
+    "WrongActorType": "Only Character and Mook actors can be imported into.",
+    "Importing": "Importing {name}...",
+    "Failed": "Failed to import {name}. See the console (F12) for details.",
+    "SummaryTitle": "Import finished",
+    "SummaryAdded": "Added or updated {count} items on <b>{name}</b>.",
+    "SummaryMissingItems": "These items were not found in the world or the system compendiums. Add them by hand:",
+    "SummaryMissingSkills": "These skills were not found on the actor:",
+    "SummaryCopiedSkills": "These specialty skills are not in the system compendiums, so they were copied from another skill of the same group and renamed. Check their description and difficulty:",
+    "SummaryCyberware": "This cyberware was added but not installed. Install it from the sheet:",
+    "SummaryHumanity": "cyberpunkred.com does not track max Humanity and Empathy. Check both on the sheet."
+  }
+}
