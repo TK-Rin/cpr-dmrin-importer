@@ -40,5 +40,10 @@
     }
   ],
   "license": "LICENSE",
-  "readme": "README.md"
+  "readme": "README.md",
+  "url": "https://github.com/TK-Rin/cpr-dmrin-importer",
+  "manifest": "https://github.com/TK-Rin/cpr-dmrin-importer/releases/latest/download/module.json",
+  "download": "https://github.com/TK-Rin/cpr-dmrin-importer/releases/download/v0.1.0/module.zip",
+  "bugs": "https://github.com/TK-Rin/cpr-dmrin-importer/issues",
+  "changelog": "https://github.com/TK-Rin/cpr-dmrin-importer/blob/main/CHANGELOG.md"
 }
