@@ -115,8 +115,26 @@ async function openImportDialog(actor) {
 
 async function createActorFor(data) {
     const type = isNpc(data) ? "mook" : "character";
-    // DM Rin's Actor.create adds core skills and cyberware when no system data is given.
-    return Actor.implementation.create({ name: data.name || t("NewActor"), type, items: [] });
+    const name = data.name || t("NewActor");
+    // CPRMookActor.create (dmrin 1.0.0) does not return the new actor, so also
+    // catch it from the createActor hook.
+    let hookId;
+    const created = new Promise((resolve) => {
+        hookId = Hooks.on("createActor", (actor, options, userId) => {
+            if (userId === game.user.id && actor.type === type && actor.name === name) resolve(actor);
+        });
+    });
+    const timeout = new Promise(resolve => setTimeout(() => resolve(undefined), 10000));
+    try {
+        // DM Rin's Actor.create adds core skills and cyberware when no system data is given.
+        const returned = await Actor.implementation.create({ name, type, items: [] });
+        const actor = returned ?? await Promise.race([created, timeout]);
+        if (!actor) throw new Error(`Could not create a ${type} actor for ${name}`);
+        // Core skills and cyberware are added in the same create; refetch so items are current.
+        return game.actors.get(actor.id) ?? actor;
+    } finally {
+        Hooks.off("createActor", hookId);
+    }
 }
 
 async function importCharacter(data, actor) {
